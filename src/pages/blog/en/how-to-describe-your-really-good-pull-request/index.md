@@ -18,7 +18,7 @@ Imagine your team received a bug notification, a PR that was merged 6 months ago
  
  - fix the bug #12123 <- link to the ticket.
 
-At this point you wanna cry, I know! I would too. <img src="/images/how-to-describe-your-really-good-pr/hide-the-pain.jpeg" alt="hide the paing meme" style="display: inline-block; width: 25px;" />
+At this point you wanna cry, I know! I would too.
 
 I faced this situation so many times during my career regardless if it was a bug or a feature, that I just started seeing my PRs descriptions as documentation and time saver. As a really good documentation my expectation is that it answers as many questions as I can have at any point, such as:
 

@@ -6,7 +6,8 @@ import fs from 'fs';
 
 const { frontmatter, file } = Astro.props;
 
-const stats = readingTime(fs.readFileSync(file, 'utf8'));
+// Figures are inline SVG; their markup isn't reading material.
+const stats = readingTime(fs.readFileSync(file, 'utf8').replace(/<svg[\s\S]*?<\/svg>/g, ''));
 const isEnglish = frontmatter.languageKey === 'en';
 const lang = isEnglish ? 'en' : 'pt-br';
 

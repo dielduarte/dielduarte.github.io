@@ -18,7 +18,7 @@ Imagine que sua equipe recebeu uma notificação de bug, e uma pull request que 
 
 - Corrige o bug #12123 <- link para o ticket.
 
-Neste ponto, você quer chorar, eu sei! Eu também iria. <img src="/images/how-to-describe-your-really-good-pr/hide-the-pain.jpeg" alt="meme do escondendo a dor" style="display: inline-block; width: 25px;" />
+Neste ponto, você quer chorar, eu sei! Eu também iria.
 
 Enfrentei essa situação muitas vezes ao longo da minha carreira, seja um bug ou uma funcionalidade, e comecei a ver as descrições das minhas pull requests como documentação e economia de tempo. Em uma documentação realmente boa, minha expectativa é que ela responda o máximo de perguntas possível em qualquer momento, tais como:
 

@@ -210,6 +210,31 @@ const { title, dek, facts, backHref, backLabel } = Astro.props;
     margin: 2em 0;
   }
 
+  .prose :global(.fig) { margin: 2.4em 0; }
+
+  .prose :global(.fig-plate) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--ink);
+  }
+
+  .prose :global(.fig figcaption) {
+    max-width: 62ch;
+    margin-top: 10px;
+    font-family: var(--font-grotesk);
+    font-size: var(--fs-small);
+    line-height: 1.4;
+    color: var(--muted);
+  }
+
+  .prose :global(.fig figcaption b) {
+    margin-right: 4px;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    color: var(--ink);
+  }
+
   .prose :global(hr) {
     border: 0;
     border-top: 1px solid var(--rule);
