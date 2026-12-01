@@ -9,7 +9,8 @@
     "preview": "astro preview",
     "gh-pages": "gh-pages -f -t -d dist -b main",
     "astro": "astro",
-    "test": "node --test 'src/**/*.test.ts'"
+    "test": "node --test 'src/**/*.test.ts' 'scripts/**/*.test.ts'",
+    "figures": "node scripts/figures.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^3.6.1",
