@@ -7,7 +7,7 @@
     "start": "astro dev",
     "build": "NODE_ENV=production astro build",
     "preview": "astro preview",
-    "gh-pages": "gh-pages -f -d dist -b main",
+    "gh-pages": "gh-pages -f -t -d dist -b main",
     "astro": "astro",
     "test": "node --test 'src/**/*.test.ts'"
   },
