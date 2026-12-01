@@ -99,6 +99,9 @@ const alternates = alternateLinks({ lang, pathname: Astro.url.pathname, langSwit
           var(--rule) 0 1px,
           transparent 1px calc(100% / var(--cols))
         );
+        /* A short tile repeated down the page: on long posts a page-tall gradient gets
+           rasterised at reduced resolution, which blurs, doubles and drops the hairlines. */
+        background-size: 100% 64px;
         pointer-events: none;
       }
 
